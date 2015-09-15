@@ -1,10 +1,11 @@
 1) What is the output of the following code?
-
-`for (var i = 1; i <= 5; i++) {
+<code><pre>
+for (var i = 1; i <= 5; i++) {
   setTimeout(function() {
-    console.log(i + " ");
+  console.log(i + " ");
   }, i * 1000);
-}`
+}
+</pre></code>
 
 http://plnkr.co/edit/gAhNc3who1xVz2iBQzVL
 
