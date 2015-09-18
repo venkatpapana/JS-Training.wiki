@@ -32,4 +32,10 @@ It is not a snapshot of the lexical scope, it referes to that exact same objs.
 
 adv.: stylistic, keeping a ref to api, we can modify the api at runtime, we can add/remove methods/props.
 
+Object-Orienting
+----------------
+
+
+
+
 
