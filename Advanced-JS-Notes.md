@@ -24,7 +24,7 @@ It is not a snapshot of the lexical scope, it referes to that exact same objs.
 
 **classic module pattern**
 
-1. there must be an outter wrapped func (iife / normal func) that must be executed.
+1. there must be an outter wrapped func (IIFE/ normal func) that must be executed.
 1. it should return one or more inner functions with clouse over inner private scope.
 
 
