@@ -28,7 +28,7 @@ It is not a snapshot of the lexical scope, it referes to that exact same objs.
 1. it should return one or more inner functions with clouse over inner private scope.
 
 
-**Modified module pattern**: instead of returning an anonomuous obj., give it some name, e.g. poublicAPI.
+**Modified module pattern**: instead of returning an anonomuous obj., give it some name, e.g. publicAPI.
 
 adv.: stylistic, keeping a ref to api, we can modify the api at runtime, we can add/remove methods/props.
 
