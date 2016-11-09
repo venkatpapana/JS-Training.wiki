@@ -5,7 +5,7 @@ Call-sight
 
 1. "new" keyword:
   1.         creates a brand new empty obj
-  1.         brand new obj is gets linked to diff obj
+  1.         brand new obj is gets linked to diff obj (prototype object)
   1.         brand new obj is bound to "this" for the purpose of that func call
   1.         if there is no return stmt, implicitly adds a return this; stmt
 
@@ -39,6 +39,8 @@ Object-Orienting
 
 
 A constructor makes an object "linked to" its own "prototype".
+
+
 
 
 
