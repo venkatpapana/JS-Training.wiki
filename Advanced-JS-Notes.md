@@ -35,7 +35,10 @@ adv.: stylistic, keeping a ref to api, we can modify the api at runtime, we can 
 Object-Orienting
 ----------------
 
+"new": Every single 'object' is built by a constructor function.
 
+
+A constructor makes an object "linked to" its own "prototype".
 
 
 
