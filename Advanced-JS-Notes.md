@@ -1,3 +1,12 @@
+Hoisting
+=========
+JS compiler first looks for all the declarations (variables, functions) and hoisted to top
+then executes.
+during execution phase - all the "var's" will be disappears and assignments will takes place.
+For LHS reference variables, if local scope tree doesn't have a ref., then global scope will create a new ref. and returns. Not true in case of RHS.
+
+
+
 Context vs. Scope
 =================
 Scope: is nothing but the space where to look for the variables/identifiers.
