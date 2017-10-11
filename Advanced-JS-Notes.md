@@ -1,9 +1,31 @@
+Scope
+=====
 Hoisting
-=========
+--------
 JS compiler first looks for all the declarations (variables, functions) and hoisted to top
 then executes.
 during execution phase - all the "var's" will be disappears and assignments will takes place.
-For LHS reference variables, if local scope tree doesn't have a ref., then global scope will create a new ref. and returns. Not true in case of RHS.
+For LHS reference variables, if local scope tree doesn't have a ref., then global scope will create a new ref. and returns (only in non strict mode). Not true in case of RHS.
+
+Function declaration Vs expression:
+If first word in the statement should be "function" keyword its a declaration otherwise expression.
+eg. 
+function abc() {
+}
+
+var xyz = function abc() {
+}
+
+In case of expression (named expression) the function name (abc in the above eg.) exists inside its local scope, but in case of definition, its available in the parent scope (i.e. global scope)
+
+3 advantages with named func. expression vs un-named func. expression:
+1. we can refer the function with-in its body (so that we can do recursions, un-binding the handlers,...)
+   we cant rely on "this" for this purpose as this depends on the calling method
+2. useful while debugging, stack traces shows the name of the func
+3. self documented
+
+Function is the atomic unit of scope, but as of ES3 catch block of try-catch will have a blocked scope.
+
 
 
 
