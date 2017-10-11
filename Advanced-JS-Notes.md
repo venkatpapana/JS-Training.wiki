@@ -29,6 +29,7 @@ Function is the atomic unit of scope, but as of ES3 catch block of try-catch wil
 Scopes: Lexical scope, Dynamic Scope
 ------
 Lexical scope: Author time/compiler time scope
+
 Dyanmic: this
 
 
