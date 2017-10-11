@@ -26,6 +26,10 @@ In case of expression (named expression) the function name (abc in the above eg.
 
 Function is the atomic unit of scope, but as of ES3 catch block of try-catch will have a blocked scope.
 
+Scopes: Lexical scope, Dynamic Scope
+------
+Lexical scope: Author time/compiler time scope
+Dyanmic: this
 
 
 
