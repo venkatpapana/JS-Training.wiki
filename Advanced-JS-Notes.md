@@ -30,7 +30,7 @@ Scopes: Lexical scope, Dynamic Scope
 ------
 Lexical scope: Author time/compiler time scope
 
-Dyanmic: this
+Dynamic: this
 
 
 
@@ -66,7 +66,7 @@ Closure
 -------
 closure is when a "function" "remembers" its lexical scope even when the function is executed outside that lexical scope.
 
-It is not a snapshot of the lexical scope, it referes to that exact same objs.
+It is not a snapshot of the lexical scope, it refers to that exact same obj.
 
 
 **classic module pattern**
