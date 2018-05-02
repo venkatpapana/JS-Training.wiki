@@ -8,7 +8,7 @@ during execution phase - all the "var's" will be disappears and assignments will
 For LHS reference variables, if local scope tree doesn't have a ref., then global scope will create a new ref. and returns (only in non strict mode). Not true in case of RHS.
 
 Function declaration Vs expression:
-If first word in the statement should be "function" keyword its a declaration otherwise expression.
+If first word in the statement is "function" keyword, it's a declaration otherwise expression.
 eg. 
 function abc() {
 }
