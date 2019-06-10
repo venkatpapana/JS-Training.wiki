@@ -1,1 +1,2 @@
-Welcome to the JS-Training wiki!
+JS is a single-threaded non-blocking asynchronous concurrent language.
+
